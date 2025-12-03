@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinn Clothing - Moda com Estilo</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Kinn Clothing</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="detalhes.html">Detalhes</a></li>
+                <li><a href="pedido.html">Pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Bem-vindo à Kinn Clothing</h1>
+            <p>Moda que expressa sua personalidade com estilo, conforto e qualidade</p>
+        </section>
+
+        <!-- Seção de Destaques -->
+        <section class="destaques">
+            <div class="container">
+                <h2>Destaques da Temporada</h2>
+                <p class="subtitulo">As peças mais desejadas da nossa coleção</p>
+                
+                <div class="cards-container">
+                    <!-- Produto Destaque 1 -->
+                    <article class="card destaque">
+                        <div class="card-badge">Mais Vendido</div>
+                        <img src="img/azul.webp" alt="Conjunto Alegrim">
+                        <h3>Conjunto Alegrim</h3>
+                        <p class="descricao">Edição limitada com tecido premium</p>
+                        <div class="preco">R$ 799,00</div>
+                        <div class="parcelamento">ou 12x de R$ 66,58</div>
+                        <button class="btn-card" onclick="window.location.href='detalhes.html'">Ver Detalhes</button>
+                    </article>
+
+                    <!-- Produto Destaque 2 -->
+                    <article class="card destaque">
+                        <div class="card-badge">-20% OFF</div>
+                        <img src="img/20.jpg" alt="Conjunto Lap">
+                        <h3>Conjunto Lap</h3>
+                        <p class="descricao">Conjunto premium com acabamento especial</p>
+                        <div class="preco">
+                            <span class="preco-antigo">R$ 624,00</span>
+                            R$ 499,00
+                        </div>
+                        <div class="parcelamento">ou 8x de R$ 62,37</div>
+                        <button class="btn-card" onclick="window.location.href='produtos.html'">Comprar Agora</button>
+                    </article>
+
+                    <!-- Produto Destaque 3 -->
+                    <article class="card destaque">
+                        <div class="card-badge">Novidade</div>
+                        <img src="img/4.jpg" alt="Conjunto Jia X">
+                        <h3>Conjunto Jia X</h3>
+                        <p class="descricao">Conjunto em algodão com design moderno</p>
+                        <div class="preco">R$ 299,00</div>
+                        <div class="parcelamento">ou 6x de R$ 49,83</div>
+                        <button class="btn-card" onclick="window.location.href='produtos.html'">Comprar Agora</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Benefícios -->
+        <section class="beneficios">
+            <div class="container">
+                <h2>Por que Escolher a Kinn Clothing?</h2>
+                <div class="beneficios-grid">
+                    <div class="beneficio-item">
+                        <div class="beneficio-icone">🚚</div>
+                        <h3>Frete Grátis</h3>
+                        <p>Para compras acima de R$ 200 em todo o Brasil</p>
+                    </div>
+                    
+                    <div class="beneficio-item">
+                        <div class="beneficio-icone">↩️</div>
+                        <h3>Troca Fácil</h3>
+                        <p>30 dias para trocar se não ficar satisfeito</p>
+                    </div>
+                    
+                    <div class="beneficio-item">
+                        <div class="beneficio-icone">🎁</div>
+                        <h3>Presente Perfeito</h3>
+                        <p>Embalagem especial para presentear</p>
+                    </div>
+                    
+                    <div class="beneficio-item">
+                        <div class="beneficio-icone">💎</div>
+                        <h3>Qualidade Garantida</h3>
+                        <p>Tecidos selecionados e acabamento impecável</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Coleções -->
+        <section class="colecoes">
+            <div class="container">
+                <h2>Nossas Coleções</h2>
+                <p class="subtitulo">Descubra looks completos para cada ocasião</p>
+                
+                <div class="colecoes-grid">
+                    <div class="colecao-card">
+                        <img src="img/eu.jpg" alt="Coleção Casual">
+                        <div class="colecao-info">
+                            <h3>Coleção Casual</h3>
+                            <p>Conforto e estilo para o dia a dia</p>
+                            <button class="btn-card" onclick="window.location.href='produtos.html'">Ver Coleção</button>
+                        </div>
+                    </div>
+                    
+                    <div class="colecao-card">
+                        <img src="img/divqa.webp" alt="Coleção Elegante">
+                        <div class="colecao-info">
+                            <h3>Coleção Elegante</h3>
+                            <p>Para momentos especiais</p>
+                            <button class="btn-card" onclick="window.location.href='produtos.html'">Ver Coleção</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Depoimentos -->
+        <section class="depoimentos">
+            <div class="container">
+                <h2>O que Nossos Clientes Dizem</h2>
+                <div class="depoimentos-grid">
+                    <div class="depoimento-card">
+                        <div class="depoimento-texto">
+                            "Comprei o conjunto Alegrim e amei! A qualidade é excelente e chegou super rápido."
+                        </div>
+                        <div class="depoimento-autor">
+                            <strong>Maria Santos</strong>
+                            <p>São Paulo - SP</p>
+                        </div>
+                    </div>
+                    
+                    <div class="depoimento-card">
+                        <div class="depoimento-texto">
+                            "Atendimento impecável e as roupas são lindas! Já comprei várias vezes e sempre supero minhas expectativas."
+                        </div>
+                        <div class="depoimento-autor">
+                            <strong>Ana Oliveira</strong>
+                            <p>Rio de Janeiro - RJ</p>
+                        </div>
+                    </div>
+                    
+                    <div class="depoimento-card">
+                        <div class="depoimento-texto">
+                            "Presenteei minha esposa e ela adorou! A embalagem veio linda e o produto é de ótima qualidade."
+                        </div>
+                        <div class="depoimento-autor">
+                            <strong>Carlos Silva</strong>
+                            <p>Belo Horizonte - MG</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="cta-final">
+            <div class="container">
+                <h2>Pronto para Descobrir Sua Nova Peça Favorita?</h2>
+                <p>Explore nossa coleção completa e encontre o look perfeito para você</p>
+                <div class="cta-botoes">
+                    <button class="btn-card btn-grande" onclick="window.location.href='produtos.html'">Ver Todos os Produtos</button>
+                    <button class="btn-card btn-grande btn-secundario" onclick="window.location.href='sobre.html'">Conheça Nossa História</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contato">
+                <h3>Kinn Clothing</h3>
+                <p>Moda com qualidade desde 2012</p>
+                <p>📍 Rua Djavan, 123 - São Paulo, SP</p>
+                <p>📞 (56) 4022-8922</p>
+                <p>✉️ contato@kinnclothing.com.br</p>
+            </div>
+            
+            <div class="redes-sociais">
+                <h3>Siga-nos</h3>
+                <div class="social-icons">
+                    <a href="#">📱 Instagram</a>
+                    <a href="#">👍 Facebook</a>
+                    <a href="#">🎵 TikTok</a>
+                </div>
+            </div>
+            
+            <div class="links-rapidos">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="produtos.html">Todos os Produtos</a></li>
+                    <li><a href="sobre.html">Sobre a Empresa</a></li>
+                    <li><a href="pedido.html">Finalizar Pedido</a></li>
+                    <li><a href="detalhes.html">Produto em Destaque</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="pagamento-info">
+            <h4>Formas de Pagamento</h4>
+            <div class="pagamento-icones">
+                <span>💳</span>
+                <span>📱</span>
+                <span>🏦</span>
+                <span>💰</span>
+            </div>
+            <p>Cartões de crédito, débito, PIX e boleto bancário</p>
+        </div>
+        
+        <p class="copyright">&copy; 2024 Kinn Clothing. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Kinn Clothing</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Kinn Clothing</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="detalhes.html">Detalhes</a></li>
+                <li><a href="pedido.html">Pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero sobre-hero">
+            <h1>Sobre a Kinn Clothing</h1>
+            <p>Mais de 10 anos vestindo sonhos e conquistas</p>
+        </section>
+
+        <!-- BLOCO COM TEXTO DA HISTÓRIA (FICTÍCIA) -->
+        <section class="historia">
+            <div class="container">
+                <h2>Nossa História</h2>
+                <p>A <strong>Kinn Clothing</strong> nasceu em 2012 no coração de São Paulo, quando a fundadora Maria Silva percebeu que faltavam opções de roupas que unissem estilo, conforto e preço acessível. Começamos como uma pequena loja de bairro, onde cada peça era escolhida com cuidado e carinho.</p>
+                <p>Em 2015, expandimos para o e-commerce, levando nossa moda para todo o Brasil. Em 2018, inauguramos nossa primeira fábrica própria, garantindo controle total sobre a qualidade dos tecidos e acabamentos.</p>
+                <p>Hoje, somos uma das marcas mais queridas do Brasil, com mais de 500 mil clientes satisfeitos e uma equipe dedicada que ama o que faz. Continuamos fiéis à nossa essência: oferecer moda de qualidade que faz as pessoas se sentirem especiais.</p>
+            </div>
+        </section>
+
+        <!-- ÁREA EM DUAS COLUNAS COM FLEXBOX -->
+        <section class="contato-duas-colunas">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <div class="colunas-flex">
+                    <!-- COLUNA 1: INFORMAÇÕES DE CONTATO -->
+                    <div class="coluna-info">
+                        <h3>Informações de Contato</h3>
+                        <div class="info-item">
+                            <strong>📞 Telefone:</strong>
+                            <p>(56) 4022-8922</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>✉️ E-mail:</strong>
+                            <p>contato@kinnclothing.com.br</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>⏰ Horário de Funcionamento:</strong>
+                            <p>Segunda a Sexta: 9h às 18h</p>
+                            <p>Sábado: 9h às 14h</p>
+                            <p>Domingo: Fechado</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>📍 Endereço:</strong>
+                            <p>Rua Djavan, 123</p>
+                            <p>Bairro Michael Jackson</p>
+                            <p>São Paulo - SP</p>
+                        </div>
+                    </div>
+
+                    <!-- COLUNA 2: MAPA ESTÁTICO (IMAGEM) -->
+                    <div class="coluna-mapa">
+                        <h3>Onde Estamos</h3>
+                        <div class="mapa-estatico">
+                            <!-- Substitua esta imagem por um mapa real ou use a API do Google Maps Static -->
+                            <img src="https://via.placeholder.com/600x400/9370db/ffffff?text=Mapa+da+Loja+Kinn+Clothing" 
+                                 alt="Mapa da localização da Kinn Clothing">
+                            <p class="mapa-legenda">Nossa loja física no coração de São Paulo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOSSA EQUIPE: CARDS COM FOTO, NOME E CARGO -->
+        <section class="nossa-equipe">
+            <div class="container">
+                <h2>Nossa Equipe</h2>
+                <p class="subtitulo">Conheça o time que faz a Kinn Clothing acontecer</p>
+                
+                <div class="equipe-cards">
+                    <!-- CARD 1 -->
+                    <div class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Maria Silva">
+                        </div>
+                        <h3>Maria Silva</h3>
+                        <p class="cargo">CEO & Fundadora</p>
+                        <p class="descricao">12 anos de experiência em moda</p>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Carlos Santos">
+                        </div>
+                        <h3>Carlos Santos</h3>
+                        <p class="cargo">Diretor Criativo</p>
+                        <p class="descricao">Designer formado na FAAP</p>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Ana Oliveira">
+                        </div>
+                        <h3>Ana Oliveira</h3>
+                        <p class="cargo">Gerente de Vendas</p>
+                        <p class="descricao">Especialista em atendimento</p>
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Pedro Costa">
+                        </div>
+                        <h3>Pedro Costa</h3>
+                        <p class="cargo">Coordenador de Marketing</p>
+                        <p class="descricao">Mestre em Marketing Digital</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contato">
+                <h3>Kinn Clothing</h3>
+                <p>Moda com qualidade desde 2012</p>
+                <p>(56) 4022-8922 | contato@kinnclothing.com.br</p>
+            </div>
+            <div class="redes-sociais">
+                <h3>Siga-nos</h3>
+                <div class="social-icons">
+                    <a href="#">📱 Instagram</a>
+                    <a href="#">👍 Facebook</a>
+                    <a href="#">🎵 TikTok</a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2024 Kinn Clothing. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
